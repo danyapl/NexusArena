@@ -6,4 +6,5 @@ Los capitanes pueden crear equipos, armar su alineación y solicitar la inscripc
 
 El proyecto usa HTML, CSS y JavaScript para la interfaz, Node.js con Express para el servidor y MongoDB Atlas para guardar los datos. Fue desarrollado como proyecto integrador de Desarrollo de Aplicaciones Web.
 
-**Sitio en Render:** pendiente de publicación.
+**Sitio en Render:** https://nexus-arena-tlwp.onrender.com/
+
